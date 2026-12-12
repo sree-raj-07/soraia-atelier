@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice &amp; Methodology — Soraia Atelier</title>
+    <meta
+      name="description"
+      content="Studio manifesto, principals Elena Vance and Kenji Takahashi, and the four-stage architectural process of Soraia Atelier in Zurich and Kyoto."
+    />
+    <meta property="og:title" content="Practice &amp; Methodology — Soraia Atelier" />
+    <meta
+      property="og:description"
+      content="Discover how Soraia Atelier pairs Swiss structural precision with Japanese craft from site topography to material aging."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italiana&family=Raleway:wght@200;300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="sa-header">
+      <a href="./index.html" class="sa-brand">soraia atelier</a>
+
+      <nav class="sa-header-nav" aria-label="Primary navigation">
+        <a href="./studio.html" class="sa-header-link" aria-current="page">Studio</a>
+        <a href="./projects.html" class="sa-header-link">Selected Works</a>
+        <a href="./index.html#vision" class="sa-header-link">Philosophy</a>
+        <a href="./contact.html" class="sa-header-link">Commissions</a>
+      </nav>
+
+      <button
+        type="button"
+        class="sa-menu-btn"
+        data-nav-open
+        aria-expanded="false"
+        aria-controls="sa-nav-overlay"
+        aria-label="Open navigation menu"
+      >
+        <span class="sa-menu-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </header>
+
+    <!-- Split-Curtain Fullscreen Navigation Overlay -->
+    <div
+      id="sa-nav-overlay"
+      class="sa-nav-overlay sa-dark-context"
+      data-nav-overlay
+      data-lenis-prevent
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Site navigation"
+    >
+      <div class="sa-nav-curtains" aria-hidden="true">
+        <div class="sa-nav-curtain sa-nav-curtain--left"></div>
+        <div class="sa-nav-curtain sa-nav-curtain--right"></div>
+      </div>
+
+      <div class="sa-nav-inner">
+        <div class="sa-nav-body">
+          <nav aria-label="Overlay navigation">
+            <ul class="sa-nav-list">
+              <li class="sa-nav-item">
+                <a href="./studio.html">
+                  <span class="sa-nav-item-label">Studio</span>
+                </a>
+              </li>
+              <li class="sa-nav-item">
+                <a href="./projects.html">
+                  <span class="sa-nav-item-label">Selected Works</span>
+                </a>
+              </li>
+              <li class="sa-nav-item">
+                <a href="./index.html#vision">
+                  <span class="sa-nav-item-label">Philosophy</span>
+                </a>
+              </li>
+              <li class="sa-nav-item">
+                <a href="./contact.html">
+                  <span class="sa-nav-item-label">Commissions</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <aside class="sa-nav-aside">
+            <div>
+              <p class="sa-nav-address-label">Direct Inquiries</p>
+              <p class="sa-nav-address-text">
+                <a href="mailto:studio@soraiaatelier.com">studio@soraiaatelier.com</a>
+              </p>
+            </div>
+            <div>
+              <p class="sa-nav-address-label">Zurich Studio</p>
+              <p class="sa-nav-address-text">Talstrasse 82, 8001 Zürich, Switzerland</p>
+            </div>
+            <div>
+              <p class="sa-nav-address-label">Kyoto Studio</p>
+              <p class="sa-nav-address-text">18 Nanzenji Kusakawacho, Sakyo-ku, Kyoto</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="sa-nav-footer">
+          <span>Zurich &amp; Kyoto · est. 2019</span>
+          <span>soraia atelier</span>
+        </div>
+      </div>
+    </div>
+
+    <main class="sa-page-main">
+      <section class="sa-page-hero">
+        <div class="sa-section-bar">
+          <span class="sa-micro">PRACTICE &amp; METHODOLOGY · EST. 2019</span>
+        </div>
+        <div class="sa-page-hero-grid">
+          <h1 class="sa-page-title">Practice &amp; Craft</h1>
+          <p class="sa-body-copy" style="margin:0;">
+            Two ateliers bound by shared discipline: building quiet, tactile spaces rooted in bedrock geology,
+            timber joinery, and slow daylight.
+          </p>
+        </div>
+      </section>
+
+      <!-- Full-Bleed Studio Photograph -->
+      <section aria-label="Soraia Atelier workspace">
+        <img
+          class="sa-studio-fullbleed"
+          src="./assets/images/studio_atelier_interior_1797066682954.jpg"
+          alt="Soraia Atelier drafting room with board-formed concrete walls, balsa architectural models, and quartzite samples"
+          referrerpolicy="no-referrer"
+        />
+      </section>
+
+      <!-- Studio Manifesto -->
+      <section class="sa-manifesto-section" aria-labelledby="manifesto-heading">
+        <div>
+          <span class="sa-micro">STUDIO MANIFESTO</span>
+          <p class="sa-body-copy" style="margin-top: 1rem;">
+            Zurich · Kyoto
+          </p>
+        </div>
+
+        <div data-reveal>
+          <h2 id="manifesto-heading" class="sa-manifesto-quote">
+            Architecture is not an object placed upon land; it is an instrument that measures wind, shadow, and human stillness.
+          </h2>
+          <p class="sa-body-copy" style="margin:0 0 1.25rem; max-width:62ch;">
+            Founded in 2019, Soraia Atelier works across Switzerland and Japan with a deliberate rhythm. Rather than
+            treating architecture, interior millwork, and garden earthwork as separate contracts, we draw every threshold
+            from a single material vocabulary—pairing split quartzite, lime-washed earthen plaster, board-formed concrete,
+            and untreated alpine larch or charred hinoki cedar.
+          </p>
+          <p class="sa-body-copy" style="margin:0; max-width:62ch;">
+            We build physical 1:20 daylight models in both ateliers before finalizing structural drawings, testing how winter
+            low sun grazes rough stone or how rain drains across gravel courts. Every commission is detailed to weather
+            dignifiedly across fifty years of seasonal shifts.
+          </p>
+        </div>
+      </section>
+
+      <!-- Principal Profiles -->
+      <section class="sa-principals-section" aria-labelledby="principals-heading">
+        <div class="sa-section-bar">
+          <h2 id="principals-heading" class="sa-micro" style="margin:0;">FOUNDING PRINCIPALS</h2>
+        </div>
+
+        <div class="sa-principals-cards">
+          <article class="sa-principal-card" data-reveal>
+            <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--sa-border); padding-bottom:0.85rem;">
+              <span class="sa-micro">Zurich Partner</span>
+              <span class="sa-index-num">ETH Zürich · SIA</span>
+            </div>
+            <h3 class="sa-display" style="margin:0; font-size:2.4rem;">Elena Vance</h3>
+            <p class="sa-body-copy" style="margin:0;">
+              Elena leads structural massing, alpine masonry envelopes, and adaptive reuse across Switzerland and northern
+              Europe. Prior to founding Soraia Atelier, she spent nine years researching load-bearing quartzite construction
+              and monolithic lime-hemp thermal assemblies in Graubünden.
+            </p>
+            <div style="border-top:1px solid var(--sa-border); padding-top:1rem; font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--sa-ink-secondary);">
+              Focus: Alpine Residences · Structural Concrete · Adaptive Reuse
+            </div>
+          </article>
+
+          <article class="sa-principal-card" data-reveal>
+            <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--sa-border); padding-bottom:0.85rem;">
+              <span class="sa-micro">Kyoto Partner</span>
+              <span class="sa-index-num">Kyoto Univ. · JIA</span>
+            </div>
+            <h3 class="sa-display" style="margin:0; font-size:2.4rem;">Kenji Takahashi</h3>
+            <p class="sa-body-copy" style="margin:0;">
+              Kenji directs timber joinery detailing, interior daylight architecture, and courtyard landscape integration.
+              Working directly alongside third-generation miyadaiku carpenters in Kyoto, he translates traditional
+              interlocking wood connections into quiet contemporary dwellings.
+            </p>
+            <div style="border-top:1px solid var(--sa-border); padding-top:1rem; font-size:0.75rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--sa-ink-secondary);">
+              Focus: Timber Joinery · Tea Pavilions · Courtyard Microclimate
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4-Stage Architectural Process Breakdown -->
+      <section class="sa-process-section" aria-labelledby="process-heading">
+        <div class="sa-section-bar">
+          <h2 id="process-heading" class="sa-micro" style="margin:0;">FOUR-STAGE ARCHITECTURAL PROCESS</h2>
+        </div>
+
+        <div class="sa-process-grid">
+          <article class="sa-process-step" data-reveal>
+            <h3 class="sa-process-title">Site &amp; Topography</h3>
+            <p class="sa-body-copy" style="margin:0;">
+              We survey bedrock contours, seasonal wind vectors, drainage lines, and acoustic boundaries directly on site
+              so the building footprint anchors naturally into existing terrain.
+            </p>
+          </article>
+
+          <article class="sa-process-step" data-reveal>
+            <h3 class="sa-process-title">Material &amp; Light Study</h3>
+            <p class="sa-body-copy" style="margin:0;">
+              Large-scale timber and plaster mockups are tested under solstice and equinox angles to calibrate eave depth,
+              clerestory openings, and surface reflectance.
+            </p>
+          </article>
+
+          <article class="sa-process-step" data-reveal>
+            <h3 class="sa-process-title">Structural Craft</h3>
+            <p class="sa-body-copy" style="margin:0;">
+              Detailed 1:5 joinery sheets guide quarry stonemasons, concrete formworkers, and timber artisans on site—ensuring
+              every shadow gap and threshold aligns cleanly.
+            </p>
+          </article>
+
+          <article class="sa-process-step" data-reveal>
+            <h3 class="sa-process-title">Handover &amp; Aging</h3>
+            <p class="sa-body-copy" style="margin:0;">
+              Upon completion we deliver a material stewardship monograph documenting oil treatments, stone drainage care,
+              and seasonal patina evolution over decades.
+            </p>
+          </article>
+        </div>
+
+        <div style="margin-top:3rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem;">
+          <p class="sa-body-copy" style="margin:0;">
+            Considering a site in Europe or Japan? Share your parcel details with our Zurich and Kyoto partners.
+          </p>
+          <a href="./contact.html" class="sa-btn">
+            <span>Start a Commission Dialogue</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 8H14M14 8L9 3M14 8L9 13" stroke="currentColor" stroke-width="1.1" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="sa-footer">
+      <div class="sa-footer-grid">
+        <div class="sa-footer-col">
+          <div style="display:flex; align-items:center; gap:0.85rem; margin-bottom:1.25rem;">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-label="Soraia Atelier geometric emblem">
+              <rect x="0.75" y="0.75" width="34.5" height="34.5" stroke="#0B0B0B" stroke-width="1" />
+              <line x1="18" y1="0.75" x2="18" y2="35.25" stroke="#0B0B0B" stroke-width="0.9" />
+              <line x1="0.75" y1="18" x2="35.25" y2="18" stroke="#0B0B0B" stroke-width="0.9" />
+              <circle cx="18" cy="18" r="8.5" stroke="#0B0B0B" stroke-width="1" />
+            </svg>
+            <span class="sa-display" style="font-size:1.45rem;">soraia atelier</span>
+          </div>
+          <p class="sa-body-copy" style="margin:0; max-width:28ch; font-size:0.875rem;">
+            Contemporary architecture, tactile interiors, and site-responsive courtyards. Founded 2019.
+          </p>
+        </div>
+
+        <div class="sa-footer-col">
+          <h3>Navigation</h3>
+          <ul class="sa-footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./studio.html">Studio &amp; Methodology</a></li>
+            <li><a href="./projects.html">Selected Works</a></li>
+            <li><a href="./contact.html">Commissions</a></li>
+          </ul>
+        </div>
+
+        <div class="sa-footer-col">
+          <h3>Zurich Studio</h3>
+          <address class="sa-footer-address">
+            Talstrasse 82<br />
+            8001 Zürich, Switzerland<br />
+            +41 44 211 08 40
+          </address>
+        </div>
+
+        <div class="sa-footer-col">
+          <h3>Kyoto Studio</h3>
+          <address class="sa-footer-address">
+            18 Nanzenji Kusakawacho<br />
+            Sakyo-ku, Kyoto 606-8437<br />
+            <a href="mailto:studio@soraiaatelier.com">studio@soraiaatelier.com</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="sa-footer-bottom">
+        <span>&copy; 2026 Soraia Atelier</span>
+        <span>Zurich · Kyoto · Soraia Atelier</span>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>

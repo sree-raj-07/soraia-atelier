@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commissions &amp; Inquiries — Soraia Atelier</title>
+    <meta
+      name="description"
+      content="Submit a residential, cultural, interior, or landscape commission inquiry to Soraia Atelier in Zurich and Kyoto."
+    />
+    <meta property="og:title" content="Commissions &amp; Inquiries — Soraia Atelier" />
+    <meta
+      property="og:description"
+      content="Contact our Zurich and Kyoto architecture studios regarding new commissions and spatial advisory."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Italiana&family=Raleway:wght@200;300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="sa-header">
+      <a href="./index.html" class="sa-brand">soraia atelier</a>
+
+      <nav class="sa-header-nav" aria-label="Primary navigation">
+        <a href="./studio.html" class="sa-header-link">Studio</a>
+        <a href="./projects.html" class="sa-header-link">Selected Works</a>
+        <a href="./index.html#vision" class="sa-header-link">Philosophy</a>
+        <a href="./contact.html" class="sa-header-link" aria-current="page">Commissions</a>
+      </nav>
+
+      <button
+        type="button"
+        class="sa-menu-btn"
+        data-nav-open
+        aria-expanded="false"
+        aria-controls="sa-nav-overlay"
+        aria-label="Open navigation menu"
+      >
+        <span class="sa-menu-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </header>
+
+    <!-- Split-Curtain Fullscreen Navigation Overlay -->
+    <div
+      id="sa-nav-overlay"
+      class="sa-nav-overlay sa-dark-context"
+      data-nav-overlay
+      data-lenis-prevent
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Site navigation"
+    >
+      <div class="sa-nav-curtains" aria-hidden="true">
+        <div class="sa-nav-curtain sa-nav-curtain--left"></div>
+        <div class="sa-nav-curtain sa-nav-curtain--right"></div>
+      </div>
+
+      <div class="sa-nav-inner">
+        <div class="sa-nav-body">
+          <nav aria-label="Overlay navigation">
+            <ul class="sa-nav-list">
+              <li class="sa-nav-item">
+                <a href="./studio.html">
+                  <span class="sa-nav-item-label">Studio</span>
+                </a>
+              </li>
+              <li class="sa-nav-item">
+                <a href="./projects.html">
+                  <span class="sa-nav-item-label">Selected Works</span>
+                </a>
+              </li>
+              <li class="sa-nav-item">
+                <a href="./index.html#vision">
+                  <span class="sa-nav-item-label">Philosophy</span>
+                </a>
+              </li>
+              <li class="sa-nav-item">
+                <a href="./contact.html">
+                  <span class="sa-nav-item-label">Commissions</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <aside class="sa-nav-aside">
+            <div>
+              <p class="sa-nav-address-label">Direct Inquiries</p>
+              <p class="sa-nav-address-text">
+                <a href="mailto:studio@soraiaatelier.com">studio@soraiaatelier.com</a>
+              </p>
+            </div>
+            <div>
+              <p class="sa-nav-address-label">Zurich Studio</p>
+              <p class="sa-nav-address-text">Talstrasse 82, 8001 Zürich, Switzerland</p>
+            </div>
+            <div>
+              <p class="sa-nav-address-label">Kyoto Studio</p>
+              <p class="sa-nav-address-text">18 Nanzenji Kusakawacho, Sakyo-ku, Kyoto</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="sa-nav-footer">
+          <span>Zurich &amp; Kyoto · est. 2019</span>
+          <span>soraia atelier</span>
+        </div>
+      </div>
+    </div>
+
+    <main class="sa-page-main">
+      <section class="sa-page-hero">
+        <div class="sa-section-bar">
+          <span class="sa-micro">NEW COMMISSIONS &amp; ADVISORY</span>
+        </div>
+        <div class="sa-page-hero-grid">
+          <h1 class="sa-page-title">Commissions</h1>
+          <p class="sa-body-copy" style="margin:0;">
+            We welcome inquiries for private residences, cultural pavilions, adaptive reuse, and courtyard architecture
+            beginning 2026–2028.
+          </p>
+        </div>
+      </section>
+
+      <section class="sa-contact-grid" aria-label="Commission inquiry form and studio locations">
+        <div class="sa-form-card">
+          <form id="sa-inquiry-form" novalidate>
+            <div>
+              <span class="sa-label" id="typology-group-label">Project Typology</span>
+              <input type="hidden" id="sa-typology-value" name="typology" value="" />
+              <div class="sa-typology-group" role="group" aria-labelledby="typology-group-label">
+                <button type="button" class="sa-typology-btn" data-typology-choice="Residential" aria-pressed="false">
+                  Residential
+                </button>
+                <button
+                  type="button"
+                  class="sa-typology-btn"
+                  data-typology-choice="Cultural & Hospitality"
+                  aria-pressed="false"
+                >
+                  Cultural &amp; Hospitality
+                </button>
+                <button
+                  type="button"
+                  class="sa-typology-btn"
+                  data-typology-choice="Interior & Courtyard"
+                  aria-pressed="false"
+                >
+                  Interior &amp; Courtyard
+                </button>
+                <button type="button" class="sa-typology-btn" data-typology-choice="Adaptive Reuse" aria-pressed="false">
+                  Adaptive Reuse
+                </button>
+                <button type="button" class="sa-typology-btn" data-typology-choice="Spatial Advisory" aria-pressed="false">
+                  Spatial Advisory
+                </button>
+              </div>
+              <p class="sa-field-error" data-error-for="typology" role="alert"></p>
+            </div>
+
+            <div class="sa-field-grid">
+              <div class="sa-field">
+                <label class="sa-label" for="sa-name">Your Name or Institution</label>
+                <input
+                  class="sa-input"
+                  id="sa-name"
+                  name="name"
+                  type="text"
+                  placeholder="e.g. Lukas Meyer"
+                  required
+                />
+                <p class="sa-field-error" data-error-for="name" role="alert"></p>
+              </div>
+
+              <div class="sa-field">
+                <label class="sa-label" for="sa-email">Email Address</label>
+                <input
+                  class="sa-input"
+                  id="sa-email"
+                  name="email"
+                  type="email"
+                  placeholder="name@domain.com"
+                  required
+                />
+                <p class="sa-field-error" data-error-for="email" role="alert"></p>
+              </div>
+
+              <div class="sa-field">
+                <label class="sa-label" for="sa-location">Site Location</label>
+                <input
+                  class="sa-input"
+                  id="sa-location"
+                  name="location"
+                  type="text"
+                  placeholder="City, Canton, or Prefecture"
+                  required
+                />
+                <p class="sa-field-error" data-error-for="location" role="alert"></p>
+              </div>
+
+              <div class="sa-field">
+                <label class="sa-label" for="sa-timeline">Anticipated Timeline</label>
+                <select class="sa-select" id="sa-timeline" name="timeline" required>
+                  <option value="">Select project horizon</option>
+                  <option value="Q3 2026 – 2027">Q3 2026 – 2027</option>
+                  <option value="2027 – 2028">2027 – 2028</option>
+                  <option value="2028 or later">2028 or later</option>
+                  <option value="Site Feasibility First">Site Feasibility Study First</option>
+                </select>
+                <p class="sa-field-error" data-error-for="timeline" role="alert"></p>
+              </div>
+
+              <div class="sa-field sa-field--full">
+                <label class="sa-label" for="sa-brief">Site Context &amp; Architectural Brief</label>
+                <textarea
+                  class="sa-textarea"
+                  id="sa-brief"
+                  name="brief"
+                  placeholder="Describe parcel topography, approximate area in sq.m., existing structures, and material ambitions..."
+                  required
+                ></textarea>
+                <p class="sa-field-error" data-error-for="brief" role="alert"></p>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;">
+              <span class="sa-micro" style="color: var(--sa-index);">Reviewed directly by Principals</span>
+              <button type="submit" class="sa-btn">
+                <span>Submit Commission Inquiry</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2 8H14M14 8L9 3M14 8L9 13" stroke="currentColor" stroke-width="1.1" />
+                </svg>
+              </button>
+            </div>
+          </form>
+
+          <div id="sa-inquiry-confirmation" class="sa-form-confirm" hidden tabindex="-1" role="status" aria-live="polite">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:1px solid var(--sa-border); padding-bottom:0.85rem;">
+              <span class="sa-micro">Inquiry Registered</span>
+              <span class="sa-micro sa-tabular" data-confirm-ref>SA-2026-INQ</span>
+            </div>
+            <h2 class="sa-display" style="margin:0; font-size:2.4rem;">Thank you for writing to Soraia Atelier.</h2>
+            <p class="sa-body-copy" style="margin:0;" data-confirm-summary></p>
+            <div>
+              <button type="button" class="sa-btn sa-btn--outline" data-inquiry-reset>
+                <span>Submit Another Inquiry</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <aside aria-label="Studio locations and direct correspondence">
+          <div class="sa-studio-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--sa-border); padding-bottom:0.75rem; margin-bottom:1.25rem;">
+              <span class="sa-micro">Zurich Studio</span>
+              <span class="sa-index-num">CH</span>
+            </div>
+            <h2 class="sa-display" style="margin:0 0 0.75rem; font-size:2rem;">Zürich</h2>
+            <address class="sa-footer-address">
+              Talstrasse 82<br />
+              8001 Zürich, Switzerland<br />
+              +41 44 211 08 40<br />
+              Mon – Fri · 09:00 – 18:00 CET
+            </address>
+          </div>
+
+          <div class="sa-studio-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--sa-border); padding-bottom:0.75rem; margin-bottom:1.25rem;">
+              <span class="sa-micro">Kyoto Studio</span>
+              <span class="sa-index-num">JP</span>
+            </div>
+            <h2 class="sa-display" style="margin:0 0 0.75rem; font-size:2rem;">Kyoto</h2>
+            <address class="sa-footer-address">
+              18 Nanzenji Kusakawacho<br />
+              Sakyo-ku, Kyoto 606-8437, Japan<br />
+              +81 75 751 4412<br />
+              Mon – Fri · 09:30 – 18:30 JST
+            </address>
+          </div>
+
+          <div class="sa-studio-card">
+            <span class="sa-micro" style="display:block; margin-bottom:0.75rem;">Direct Correspondence</span>
+            <p class="sa-body-copy" style="margin:0 0 0.5rem;">
+              Commissions &amp; Press:
+              <a href="mailto:studio@soraiaatelier.com" style="color:var(--sa-ink); text-decoration:underline;">
+                studio@soraiaatelier.com
+              </a>
+            </p>
+            <p class="sa-body-copy" style="margin:0;">
+              Appointments by prior arrangement in both Zurich and Kyoto.
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="sa-footer">
+      <div class="sa-footer-grid">
+        <div class="sa-footer-col">
+          <div style="display:flex; align-items:center; gap:0.85rem; margin-bottom:1.25rem;">
+            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-label="Soraia Atelier geometric emblem">
+              <rect x="0.75" y="0.75" width="34.5" height="34.5" stroke="#0B0B0B" stroke-width="1" />
+              <line x1="18" y1="0.75" x2="18" y2="35.25" stroke="#0B0B0B" stroke-width="0.9" />
+              <line x1="0.75" y1="18" x2="35.25" y2="18" stroke="#0B0B0B" stroke-width="0.9" />
+              <circle cx="18" cy="18" r="8.5" stroke="#0B0B0B" stroke-width="1" />
+            </svg>
+            <span class="sa-display" style="font-size:1.45rem;">soraia atelier</span>
+          </div>
+          <p class="sa-body-copy" style="margin:0; max-width:28ch; font-size:0.875rem;">
+            Contemporary architecture, tactile interiors, and site-responsive courtyards. Founded 2019.
+          </p>
+        </div>
+
+        <div class="sa-footer-col">
+          <h3>Navigation</h3>
+          <ul class="sa-footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./studio.html">Studio &amp; Methodology</a></li>
+            <li><a href="./projects.html">Selected Works</a></li>
+            <li><a href="./contact.html">Commissions</a></li>
+          </ul>
+        </div>
+
+        <div class="sa-footer-col">
+          <h3>Zurich Studio</h3>
+          <address class="sa-footer-address">
+            Talstrasse 82<br />
+            8001 Zürich, Switzerland<br />
+            +41 44 211 08 40
+          </address>
+        </div>
+
+        <div class="sa-footer-col">
+          <h3>Kyoto Studio</h3>
+          <address class="sa-footer-address">
+            18 Nanzenji Kusakawacho<br />
+            Sakyo-ku, Kyoto 606-8437<br />
+            <a href="mailto:studio@soraiaatelier.com">studio@soraiaatelier.com</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="sa-footer-bottom">
+        <span>&copy; 2026 Soraia Atelier</span>
+        <span>Zurich · Kyoto · Soraia Atelier</span>
+      </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>
